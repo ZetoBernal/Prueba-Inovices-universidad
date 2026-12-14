@@ -1,6 +1,6 @@
 # Global Invoice
 
-Prueba técnica Full Stack: motor de tributación dinámico, integración con un sistema legado por SOAP, dashboard reactivo y control de acceso por roles.
+Prueba Full Stack: motor de tributación dinámico, integración con un sistema legado por SOAP, dashboard reactivo y control de acceso por roles.
 
 ## Arquitectura
 
